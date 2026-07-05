@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATM Parts & Computer Equipment Catalog - Apex Signature</title>
+  <meta name="description" content="Explore our catalog of genuine ATM components (NCR, Hyosung, Diebold Nixdorf) and office computer equipment. Fast matching and delivery across Nigeria.">
+  
+  <!-- Tailwind CSS via Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroon: {
+              50: '#fef2f2',
+              100: '#fee2e2',
+              200: '#fecaca',
+              300: '#fca5a5',
+              400: '#ef4444',
+              500: '#990000',
+              600: '#800000',
+              700: '#660000',
+              800: '#4d0000',
+              900: '#330000',
+              950: '#1a0000',
+            }
+          },
+          fontFamily: {
+            sans: ['Outfit', 'Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="flex flex-col min-h-screen text-zinc-800 bg-white">
+
+  <!-- Header Section -->
+  <header class="sticky top-0 z-50 w-full glass-nav border-b border-zinc-800 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center space-x-3 group">
+          <div class="p-2.5 bg-maroon-600 rounded-lg text-white shadow-lg shadow-maroon-900/30 group-hover:bg-maroon-500 transition-colors">
+            <i data-lucide="shield-check" class="h-6 w-6"></i>
+          </div>
+          <div>
+            <span class="block text-lg font-bold text-white tracking-wide uppercase group-hover:text-maroon-400 transition-colors">Apex Signature</span>
+            <span class="block text-xxs text-zinc-400 font-medium tracking-widest uppercase -mt-1">Trading & Supplies</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex space-x-8 text-sm font-medium">
+          <a href="index.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Home</a>
+          <a href="about.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">About Us</a>
+          <a href="products.html" class="text-maroon-400 border-b-2 border-maroon-500 pb-1 px-1 transition-all">ATM Parts & Supply</a>
+          <a href="services.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Repair & Support</a>
+          <a href="contact.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Contact Us</a>
+        </nav>
+
+        <!-- CTA Header Button -->
+        <div class="hidden md:flex items-center space-x-4">
+          <a href="contact.html" class="px-5 py-2.5 bg-maroon-600 text-white rounded-lg font-semibold text-sm hover:bg-maroon-500 shadow-md shadow-maroon-950/50 hover:shadow-maroon-500/20 transition-all hover-lift">
+            Request a Quote
+          </a>
+        </div>
+
+        <!-- Mobile menu button -->
+        <div class="md:hidden flex items-center">
+          <button id="mobile-menu-btn" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-zinc-400 hover:text-white hover:bg-zinc-900 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false">
+            <span class="sr-only">Open main menu</span>
+            <i data-lucide="menu" id="menu-icon-open" class="h-6 w-6"></i>
+            <i data-lucide="x" id="menu-icon-close" class="h-6 w-6 hidden"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="hidden md:hidden bg-zinc-950/95 border-b border-zinc-800" id="mobile-menu">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-base font-semibold">
+        <a href="index.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Home</a>
+        <a href="about.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">About Us</a>
+        <a href="products.html" class="bg-maroon-600/20 text-maroon-400 block px-3 py-3 rounded-md">ATM Parts & Supply</a>
+        <a href="services.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Repair & Support</a>
+        <a href="contact.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Contact Us</a>
+        <a href="contact.html" class="w-full text-center block bg-maroon-600 text-white mt-4 px-4 py-3 rounded-md shadow-md">Request a Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="bg-black text-white py-16 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#18181b_1px,transparent_1px),linear-gradient(to_bottom,#18181b_1px,transparent_1px)] bg-[size:4rem_4rem] opacity-20"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center space-y-3">
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight">Products & Hardware Supply</h1>
+      <p class="text-maroon-400 font-medium text-sm sm:text-base uppercase tracking-widest">Genuine Compatible ATM Components & Business Systems</p>
+    </div>
+  </section>
+
+  <!-- Catalog Section -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Matching Alert Callout -->
+      <div class="p-6 bg-zinc-950 text-slate-100 rounded-2xl border border-zinc-800 mb-12 flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg animate-on-scroll">
+        <div class="flex items-center space-x-4">
+          <div class="p-3 bg-maroon-600/20 text-maroon-400 rounded-xl">
+            <i data-lucide="cpu" class="h-6 w-6"></i>
+          </div>
+          <div>
+            <h4 class="text-base font-bold">Have a Specific Part Number?</h4>
+            <p class="text-xs text-zinc-400 mt-1 leading-relaxed">Our inventory houses thousands of unique manufacture codes. Contact us with your exact serial number for rapid sourcing.</p>
+          </div>
+        </div>
+        <a href="contact.html?type=part" class="px-5 py-2.5 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all shadow-md shadow-maroon-950/40 hover-lift whitespace-nowrap">
+          Submit Part Inquiry
+        </a>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="flex flex-wrap justify-center gap-3 mb-12 animate-on-scroll">
+        <button data-tab="all" class="tab-btn active px-5 py-2.5 rounded-full border border-zinc-300 font-semibold text-sm transition-all hover:bg-zinc-50">
+          All Hardware
+        </button>
+        <button data-tab="atm-parts" class="tab-btn px-5 py-2.5 rounded-full border border-zinc-300 font-semibold text-sm transition-all hover:bg-zinc-50">
+          ATM Parts Supply
+        </button>
+        <button data-tab="computer-equipment" class="tab-btn px-5 py-2.5 rounded-full border border-zinc-300 font-semibold text-sm transition-all hover:bg-zinc-50">
+          Computer Systems & Accessories
+        </button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 animate-on-scroll">
+        
+        <!-- Product 1: Card Reader -->
+        <div class="product-card bg-white rounded-xl border border-zinc-200 shadow-sm flex flex-col justify-between overflow-hidden hover-lift" data-category="atm-parts">
+          <div class="h-48 overflow-hidden bg-slate-200 relative">
+            <img src="assets/images/atm_parts_display.png" alt="ATM Card Reader Module" class="w-full h-full object-cover">
+            <span class="absolute top-4 right-4 bg-zinc-950/90 text-white text-xxs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">ATM Module</span>
+          </div>
+          <div class="p-6 flex-grow">
+            <h4 class="text-lg font-bold text-zinc-900 mb-2">Motorized & Dip Card Readers</h4>
+            <p class="text-xs text-zinc-500 leading-relaxed mb-4">Genuine compatible card reader modules, magnetic strip and smart card controllers with interface cables.</p>
+            <div class="text-xxs font-bold text-maroon-600 uppercase tracking-widest mb-1">Supported Brands</div>
+            <p class="text-xs text-zinc-600">NCR, Hyosung, Diebold Nixdorf</p>
+          </div>
+          <div class="p-6 pt-0">
+            <a href="contact.html?item=card-reader" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+              Request Quote
+            </a>
+          </div>
+        </div>
+
+        <!-- Product 2: Cash Dispenser -->
+        <div class="product-card bg-white rounded-xl border border-zinc-200 shadow-sm flex flex-col justify-between overflow-hidden hover-lift" data-category="atm-parts">
+          <div class="h-48 overflow-hidden bg-slate-200 relative">
+            <img src="assets/images/atm_parts_display.png" alt="Cash Dispenser Cassette" class="w-full h-full object-cover">
+            <span class="absolute top-4 right-4 bg-zinc-950/90 text-white text-xxs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">ATM Module</span>
+          </div>
+          <div class="p-6 flex-grow">
+            <h4 class="text-lg font-bold text-zinc-900 mb-2">Cash Dispensers & Cassettes</h4>
+            <p class="text-xs text-zinc-500 leading-relaxed mb-4">Precision-engineered pick modules, dispenser gates, gear belts, and multi-currency secure cash cassettes.</p>
+            <div class="text-xxs font-bold text-maroon-600 uppercase tracking-widest mb-1">Supported Brands</div>
+            <p class="text-xs text-zinc-600">NCR, Hyosung, Diebold, GRG</p>
+          </div>
+          <div class="p-6 pt-0">
+            <a href="contact.html?item=dispenser" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+              Request Quote
+            </a>
+          </div>
+        </div>
+
+        <!-- Product 3: EPP Pin pad -->
+        <div class="product-card bg-white rounded-xl border border-zinc-200 shadow-sm flex flex-col justify-between overflow-hidden hover-lift" data-category="atm-parts">
+          <div class="h-48 overflow-hidden bg-slate-200 relative">
+            <img src="assets/images/atm_parts_display.png" alt="ATM EPP Pin Pad" class="w-full h-full object-cover">
+            <span class="absolute top-4 right-4 bg-zinc-950/90 text-white text-xxs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">ATM Module</span>
+          </div>
+          <div class="p-6 flex-grow">
+            <h4 class="text-lg font-bold text-zinc-900 mb-2">EPP Keyboard (PIN Pads)</h4>
+            <p class="text-xs text-zinc-500 leading-relaxed mb-4">PCI-compliant Encrypting PIN Pads. Tactile metallic finish, tamper-responsive modules, compatible connection wiring.</p>
+            <div class="text-xxs font-bold text-maroon-600 uppercase tracking-widest mb-1">Supported Brands</div>
+            <p class="text-xs text-zinc-600">NCR, Hyosung, Diebold Nixdorf</p>
+          </div>
+          <div class="p-6 pt-0">
+            <a href="contact.html?item=pinpad" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+              Request Quote
+            </a>
+          </div>
+        </div>
+
+        <!-- Product 4: Receipt Printer -->
+        <div class="product-card bg-white rounded-xl border border-zinc-200 shadow-sm flex flex-col justify-between overflow-hidden hover-lift" data-category="atm-parts">
+          <div class="h-48 overflow-hidden bg-slate-200 relative">
+            <img src="assets/images/atm_parts_display.png" alt="Thermal Receipt Printer" class="w-full h-full object-cover">
+            <span class="absolute top-4 right-4 bg-zinc-950/90 text-white text-xxs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">ATM Module</span>
+          </div>
+          <div class="p-6 flex-grow">
+            <h4 class="text-lg font-bold text-zinc-900 mb-2">Thermal Receipt Printers</h4>
+            <p class="text-xs text-zinc-500 leading-relaxed mb-4">High-speed journal and statement receipt printers. Includes thermal heads, cutter assemblies, and gears.</p>
+            <div class="text-xxs font-bold text-maroon-600 uppercase tracking-widest mb-1">Supported Brands</div>
+            <p class="text-xs text-zinc-600">NCR, Hyosung, Diebold Nixdorf</p>
+          </div>
+          <div class="p-6 pt-0">
+            <a href="contact.html?item=printer" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+              Request Quote
+            </a>
+          </div>
+        </div>
+
+        <!-- Product 5: Sensors & Boards -->
+        <div class="product-card bg-white rounded-xl border border-zinc-200 shadow-sm flex flex-col justify-between overflow-hidden hover-lift" data-category="atm-parts">
+          <div class="h-48 overflow-hidden bg-slate-200 relative">
+            <img src="assets/images/atm_parts_display.png" alt="ATM Control Board" class="w-full h-full object-cover">
+            <span class="absolute top-4 right-4 bg-zinc-950/90 text-white text-xxs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Electronics</span>
+          </div>
+          <div class="p-6 flex-grow">
+            <h4 class="text-lg font-bold text-zinc-900 mb-2">Control Boards, Modules & Sensors</h4>
+            <p class="text-xs text-zinc-500 leading-relaxed mb-4">Motherboards, driver modules, power boards, and photoelectric sensor switches to manage internal operations.</p>
+            <div class="text-xxs font-bold text-maroon-600 uppercase tracking-widest mb-1">Supported Brands</div>
+            <p class="text-xs text-zinc-600">All Major ATM Models (including GRG & Vortex)</p>
+          </div>
+          <div class="p-6 pt-0">
+            <a href="contact.html?item=boards" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+              Request Quote
+            </a>
+          </div>
+        </div>
+
+        <!-- Product 6: Belts, Rollers & Display -->
+        <div class="product-card bg-white rounded-xl border border-zinc-200 shadow-sm flex flex-col justify-between overflow-hidden hover-lift" data-category="atm-parts">
+          <div class="h-48 overflow-hidden bg-slate-200 relative">
+            <img src="assets/images/atm_parts_display.png" alt="ATM Belts and LCD display" class="w-full h-full object-cover">
+            <span class="absolute top-4 right-4 bg-zinc-950/90 text-white text-xxs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Peripherals</span>
+          </div>
+          <div class="p-6 flex-grow">
+            <h4 class="text-lg font-bold text-zinc-900 mb-2">Belts, Rollers & LCD Screens</h4>
+            <p class="text-xs text-zinc-500 leading-relaxed mb-4">High-durability timing belts, rubber feed rollers, industrial power supplies, LCD screens, and cabling connectors.</p>
+            <div class="text-xxs font-bold text-maroon-600 uppercase tracking-widest mb-1">Supported Brands</div>
+            <p class="text-xs text-zinc-600">NCR, Hyosung, Diebold Nixdorf</p>
+          </div>
+          <div class="p-6 pt-0">
+            <a href="contact.html?item=belts-rollers" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+              Request Quote
+            </a>
+          </div>
+        </div>
+
+        <!-- Product 7: Laptops & Desktops -->
+        <div class="product-card bg-white rounded-xl border border-zinc-200 shadow-sm flex flex-col justify-between overflow-hidden hover-lift" data-category="computer-equipment">
+          <div class="h-48 overflow-hidden bg-slate-200 relative">
+            <img src="assets/images/computer_equipment.png" alt="Office Laptops and desktops" class="w-full h-full object-cover">
+            <span class="absolute top-4 right-4 bg-zinc-950/90 text-white text-xxs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Computers</span>
+          </div>
+          <div class="p-6 flex-grow">
+            <h4 class="text-lg font-bold text-zinc-900 mb-2">Corporate Laptops & Desktops</h4>
+            <p class="text-xs text-zinc-500 leading-relaxed mb-4">Enterprise laptops and desktop workstations configured for schools, corporate head offices, and banking branches.</p>
+            <div class="text-xxs font-bold text-maroon-600 uppercase tracking-widest mb-1">Sectors Served</div>
+            <p class="text-xs text-zinc-600">Corporate Offices, Financial institutions, Schools</p>
+          </div>
+          <div class="p-6 pt-0">
+            <a href="contact.html?item=computers" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+              Request Quote
+            </a>
+          </div>
+        </div>
+
+        <!-- Product 8: Networking Switches -->
+        <div class="product-card bg-white rounded-xl border border-zinc-200 shadow-sm flex flex-col justify-between overflow-hidden hover-lift" data-category="computer-equipment">
+          <div class="h-48 overflow-hidden bg-slate-200 relative">
+            <img src="assets/images/computer_equipment.png" alt="Networking Switch Router" class="w-full h-full object-cover">
+            <span class="absolute top-4 right-4 bg-zinc-950/90 text-white text-xxs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Networking</span>
+          </div>
+          <div class="p-6 flex-grow">
+            <h4 class="text-lg font-bold text-zinc-900 mb-2">Networking Devices & Storage</h4>
+            <p class="text-xs text-zinc-500 leading-relaxed mb-4">Gigabit network switches, wireless routers, server racks, external backup drives, and NAS data storage systems.</p>
+            <div class="text-xxs font-bold text-maroon-600 uppercase tracking-widest mb-1">Brands Stocked</div>
+            <p class="text-xs text-zinc-600">Cisco, Ubiquiti, TP-Link, WD, Seagate</p>
+          </div>
+          <div class="p-6 pt-0">
+            <a href="contact.html?item=networking" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+              Request Quote
+            </a>
+          </div>
+        </div>
+
+        <!-- Product 9: Office IT Accessories -->
+        <div class="product-card bg-white rounded-xl border border-zinc-200 shadow-sm flex flex-col justify-between overflow-hidden hover-lift" data-category="computer-equipment">
+          <div class="h-48 overflow-hidden bg-slate-200 relative">
+            <img src="assets/images/computer_equipment.png" alt="Computer Accessories" class="w-full h-full object-cover">
+            <span class="absolute top-4 right-4 bg-zinc-950/90 text-white text-xxs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Accessories</span>
+          </div>
+          <div class="p-6 flex-grow">
+            <h4 class="text-lg font-bold text-zinc-900 mb-2">Office IT Peripherals & Accessories</h4>
+            <p class="text-xs text-zinc-500 leading-relaxed mb-4">Keyboards, mice, UPS backup power devices, surge protectors, and standard accessories to keep offices running.</p>
+            <div class="text-xxs font-bold text-maroon-600 uppercase tracking-widest mb-1">Target Audience</div>
+            <p class="text-xs text-zinc-600">Offices, IT service providers, Business centers</p>
+          </div>
+          <div class="p-6 pt-0">
+            <a href="contact.html?item=accessories" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+              Request Quote
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct Sourcing Request Section -->
+  <section class="py-16 bg-zinc-50 border-t border-zinc-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12 animate-on-scroll">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-maroon-600 mb-2">Direct Sourcing</h2>
+        <h3 class="text-3xl font-extrabold text-zinc-900">Request Parts & IT Equipment</h3>
+        <p class="mt-3 text-zinc-500 font-light">Submit the exact details of the hardware you require, and our matching experts will send a quote immediately.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+        <!-- Form 1: ATM Parts Sourcing -->
+        <div class="bg-white p-8 rounded-2xl border border-zinc-200 shadow-md animate-on-scroll">
+          <div class="flex items-center space-x-3 mb-6">
+            <div class="p-2.5 bg-maroon-100 text-maroon-600 rounded-lg">
+              <i data-lucide="cpu" class="h-5 w-5"></i>
+            </div>
+            <h4 class="text-xl font-bold text-zinc-900">Request ATM Parts</h4>
+          </div>
+
+          <form id="atm-request-form" class="space-y-4">
+            <div>
+              <label for="atm-brand" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">ATM Brand *</label>
+              <select id="atm-brand" name="atm-brand" required class="w-full px-4 py-3 bg-white border border-zinc-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-maroon-500 focus:border-maroon-500 transition-all">
+                <option value="" disabled selected>Select Brand...</option>
+                <option value="NCR">NCR</option>
+                <option value="Hyosung">Hyosung</option>
+                <option value="Diebold Nixdorf">Diebold Nixdorf</option>
+                <option value="GRG">GRG</option>
+                <option value="Vortex">Vortex</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="atm-model" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Model Number *</label>
+              <input type="text" id="atm-model" name="atm-model" required class="w-full px-4 py-3 bg-white border border-zinc-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-maroon-500 focus:border-maroon-500 transition-all" placeholder="e.g. NCR SelfServ 6622">
+            </div>
+            <div>
+              <label for="atm-part-name" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Part Name *</label>
+              <input type="text" id="atm-part-name" name="atm-part-name" required class="w-full px-4 py-3 bg-white border border-zinc-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-maroon-500 focus:border-maroon-500 transition-all" placeholder="e.g. Card Reader Module">
+            </div>
+            <div>
+              <label for="atm-part-number" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Part Number (Optional)</label>
+              <input type="text" id="atm-part-number" name="atm-part-number" class="w-full px-4 py-3 bg-white border border-zinc-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-maroon-500 focus:border-maroon-500 transition-all" placeholder="e.g. 445-0758432">
+            </div>
+            <div>
+              <label for="atm-quantity" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Quantity *</label>
+              <input type="number" id="atm-quantity" name="atm-quantity" min="1" value="1" required class="w-full px-4 py-3 bg-white border border-zinc-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-maroon-500 focus:border-maroon-500 transition-all">
+            </div>
+            <div class="flex items-center">
+              <input type="checkbox" id="atm-urgent" name="atm-urgent" class="h-4 w-4 text-maroon-600 focus:ring-maroon-500 border-zinc-300 rounded">
+              <label for="atm-urgent" class="ml-2 block text-xs font-bold text-slate-700 uppercase tracking-wider">Urgent Request</label>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Upload Image (Recommended)</label>
+              <div class="mt-1 flex justify-center px-6 pt-5 pb-6 border-2 border-zinc-300 border-dashed rounded-lg bg-white hover:bg-zinc-50 transition-colors cursor-pointer relative">
+                <div class="space-y-1 text-center">
+                  <i data-lucide="upload-cloud" class="mx-auto h-8 w-8 text-zinc-400"></i>
+                  <div class="flex text-xs text-zinc-600">
+                    <span class="relative font-bold text-maroon-600 hover:text-maroon-500">Upload a file</span>
+                    <p class="pl-1">or drag and drop</p>
+                  </div>
+                  <p class="text-xxs text-zinc-400">PNG, JPG, WEBP up to 5MB</p>
+                </div>
+                <input type="file" name="atm-image" class="absolute inset-0 opacity-0 cursor-pointer">
+              </div>
+            </div>
+            <button type="submit" class="w-full py-3.5 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-sm font-bold shadow-md shadow-maroon-950/20 hover:shadow-maroon-500/25 transition-all">
+              Submit Request
+            </button>
+            <div class="text-center pt-2">
+              <p class="text-xs text-zinc-500">Need urgent assistance? <a href="https://wa.me/2348123456789" target="_blank" rel="noopener noreferrer" class="font-bold text-maroon-600 hover:underline">Chat on WhatsApp</a></p>
+            </div>
+          </form>
+        </div>
+
+        <!-- Form 2: IT & Office Equipment Sourcing -->
+        <div class="bg-white p-8 rounded-2xl border border-zinc-200 shadow-md animate-on-scroll">
+          <div class="flex items-center space-x-3 mb-6">
+            <div class="p-2.5 bg-maroon-100 text-maroon-600 rounded-lg">
+              <i data-lucide="laptop" class="h-5 w-5"></i>
+            </div>
+            <h4 class="text-xl font-bold text-zinc-900">Request IT & Office Equipment</h4>
+          </div>
+
+          <form id="it-request-form" class="space-y-4">
+            <div>
+              <label for="it-type" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Product Type *</label>
+              <select id="it-type" name="it-type" required class="w-full px-4 py-3 bg-white border border-zinc-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-maroon-500 focus:border-maroon-500 transition-all">
+                <option value="" disabled selected>Select Type...</option>
+                <option value="Laptop">Laptop</option>
+                <option value="Desktop">Desktop System</option>
+                <option value="Networking">Networking Device</option>
+                <option value="Storage">Storage Device</option>
+                <option value="Accessories">Accessories & Peripherals</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="it-brand" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Brand Name *</label>
+              <input type="text" id="it-brand" name="it-brand" required class="w-full px-4 py-3 bg-white border border-zinc-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-maroon-500 focus:border-maroon-500 transition-all" placeholder="e.g. HP, Dell, Cisco, Ubiquiti">
+            </div>
+            <div>
+              <label for="it-model" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Model Number *</label>
+              <input type="text" id="it-model" name="it-model" required class="w-full px-4 py-3 bg-white border border-zinc-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-maroon-500 focus:border-maroon-500 transition-all" placeholder="e.g. Latitude 5420">
+            </div>
+            <div>
+              <label for="it-item" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Item Needed *</label>
+              <input type="text" id="it-item" name="it-item" required class="w-full px-4 py-3 bg-white border border-zinc-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-maroon-500 focus:border-maroon-500 transition-all" placeholder="e.g. Core i7 Laptop / 16GB RAM">
+            </div>
+            <div>
+              <label for="it-quantity" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Quantity *</label>
+              <input type="number" id="it-quantity" name="it-quantity" min="1" value="1" required class="w-full px-4 py-3 bg-white border border-zinc-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-maroon-500 focus:border-maroon-500 transition-all">
+            </div>
+            <div class="flex items-center">
+              <input type="checkbox" id="it-urgent" name="it-urgent" class="h-4 w-4 text-maroon-600 focus:ring-maroon-500 border-zinc-300 rounded">
+              <label for="it-urgent" class="ml-2 block text-xs font-bold text-slate-700 uppercase tracking-wider">Urgent Request</label>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Upload Image (Optional)</label>
+              <div class="mt-1 flex justify-center px-6 pt-5 pb-6 border-2 border-zinc-300 border-dashed rounded-lg bg-white hover:bg-zinc-50 transition-colors cursor-pointer relative">
+                <div class="space-y-1 text-center">
+                  <i data-lucide="upload-cloud" class="mx-auto h-8 w-8 text-zinc-400"></i>
+                  <div class="flex text-xs text-slate-650">
+                    <span class="relative font-bold text-maroon-600 hover:text-maroon-500">Upload a file</span>
+                    <p class="pl-1">or drag and drop</p>
+                  </div>
+                  <p class="text-xxs text-zinc-400">PNG, JPG, WEBP up to 5MB</p>
+                </div>
+                <input type="file" name="it-image" class="absolute inset-0 opacity-0 cursor-pointer">
+              </div>
+            </div>
+            <button type="submit" class="w-full py-3.5 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-sm font-bold shadow-md shadow-maroon-950/20 hover:shadow-maroon-500/25 transition-all">
+              Submit Request
+            </button>
+            <div class="text-center pt-2">
+              <p class="text-xs text-zinc-500">Need assistance? <a href="https://wa.me/2348123456789" target="_blank" rel="noopener noreferrer" class="font-bold text-maroon-600 hover:underline">Chat on WhatsApp</a></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Modal -->
+  <div id="success-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm transition-opacity duration-300">
+    <div class="bg-white rounded-2xl max-w-md w-full p-8 border border-zinc-200 shadow-2xl relative flex flex-col items-center text-center space-y-4">
+      <div class="h-16 w-16 bg-maroon-100 text-maroon-600 rounded-full flex items-center justify-center shadow-lg shadow-maroon-100/30">
+        <i data-lucide="shield-check" class="h-10 w-10"></i>
+      </div>
+      <h3 class="text-xl font-extrabold text-zinc-900">Submission Successful</h3>
+      <p id="modal-message" class="text-xs text-zinc-500 leading-relaxed font-light">
+        Thank you for contacting us. Your message has been successfully sent. We will respond to your inquiry shortly.
+      </p>
+      <button id="close-modal-btn" class="w-full py-2.5 bg-zinc-950 hover:bg-zinc-900 text-white rounded-lg text-sm font-semibold transition-colors">
+        Close Window
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="bg-black text-zinc-400 pt-16 pb-10 border-t border-slate-900 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+        <!-- Brand Info -->
+        <div class="space-y-4">
+          <div class="flex items-center space-x-3 text-white">
+            <div class="p-2 bg-maroon-600 rounded text-white">
+              <i data-lucide="shield-check" class="h-5 w-5"></i>
+            </div>
+            <span class="font-extrabold text-base uppercase tracking-wider">Apex Signature</span>
+          </div>
+          <p class="text-xs leading-relaxed text-zinc-400 font-light">
+            Apex Signature Trading and Supplies Ltd is an established, CAC-registered supplier specializing in genuine ATM parts, IT equipment, and banking device repairs.
+          </p>
+          <div class="text-xs text-zinc-500 font-semibold uppercase tracking-wider">
+            RC: 1789423 • Est. 2021
+          </div>
+        </div>
+
+        <!-- Links: Services -->
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Our Services</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="products.html" class="hover:text-maroon-400 transition-colors">ATM Parts Supply</a></li>
+            <li><a href="products.html#computer-equipment" class="hover:text-maroon-400 transition-colors">Computer Systems</a></li>
+            <li><a href="services.html" class="hover:text-maroon-400 transition-colors">Banking Device Repair</a></li>
+            <li><a href="services.html#diagnostics" class="hover:text-maroon-400 transition-colors">Technical Consulting</a></li>
+          </ul>
+        </div>
+
+        <!-- Links: Quick Navigate -->
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Quick Navigation</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="index.html" class="hover:text-maroon-400 transition-colors">Home Page</a></li>
+            <li><a href="about.html" class="hover:text-maroon-400 transition-colors">About Corporate</a></li>
+            <li><a href="products.html" class="hover:text-maroon-400 transition-colors">Hardware Catalog</a></li>
+            <li><a href="services.html" class="hover:text-maroon-400 transition-colors">Services Portfolio</a></li>
+            <li><a href="contact.html" class="hover:text-maroon-400 transition-colors">Contact / Quotes</a></li>
+          </ul>
+        </div>
+
+        <!-- Contacts Info -->
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Reach Us Directly</h4>
+          <ul class="space-y-3 text-sm font-light">
+            <li class="flex items-start">
+              <i data-lucide="map-pin" class="h-5 w-5 text-maroon-400 mr-2 flex-shrink-0 mt-0.5"></i>
+              <span class="text-xs">Lagos State, Nigeria</span>
+            </li>
+            <li class="flex items-center">
+              <i data-lucide="phone" class="h-4 w-4 text-maroon-400 mr-2 flex-shrink-0"></i>
+              <span>+234 812 345 6789</span>
+            </li>
+            <li class="flex items-center">
+              <i data-lucide="mail" class="h-4 w-4 text-maroon-400 mr-2 flex-shrink-0"></i>
+              <span>info@apexsignature.com</span>
+            </li>
+            <li class="flex items-center pt-2">
+              <a href="https://wa.me/2348123456789" class="inline-flex items-center px-3 py-1 bg-maroon-900/30 text-maroon-400 border border-maroon-800/40 rounded text-xs hover:bg-maroon-950 transition-colors">
+                <i data-lucide="message-square" class="h-3.5 w-3.5 mr-1.5 fill-maroon-500/10"></i>
+                WhatsApp Chat
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="pt-8 border-t border-slate-900 flex flex-col sm:flex-row justify-between items-center text-xs text-zinc-500 font-light">
+        <p>© 2026 Apex Signature Trading and Supplies Ltd. All Rights Reserved.</p>
+        <p class="mt-2 sm:mt-0">Registered in Nigeria (CAC). Designed with Tech Precision.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
