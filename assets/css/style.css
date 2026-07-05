@@ -157,7 +157,13 @@ body {
 
 /* Tab Switching Active Styles */
 .tab-btn.active {
-  background-color: var(--accent-maroon);
-  color: white;
-  border-color: var(--accent-maroon);
+  background-color: rgba(128, 0, 0, 0.08) !important;
+  color: var(--accent-maroon) !important;
+  border-color: var(--accent-maroon) !important;
+}
+
+.tab-btn:hover {
+  color: var(--accent-maroon) !important;
+  border-color: var(--accent-maroon) !important;
+  background-color: rgba(128, 0, 0, 0.03) !important;
 }

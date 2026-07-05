@@ -76,8 +76,8 @@ document.addEventListener('DOMContentLoaded', () => {
     tabBtns.forEach(btn => {
       btn.addEventListener('click', () => {
         // Toggle active button
-        tabBtns.forEach(b => b.classList.remove('active', 'bg-maroon-600', 'text-white'));
-        btn.classList.add('active', 'bg-maroon-600', 'text-white');
+        tabBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
 
         const category = btn.getAttribute('data-tab');
 
