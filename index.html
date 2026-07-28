@@ -6,6 +6,8 @@
   <title>Apex Signature - ATM Parts, Computer Equipment & Banking Device Services</title>
   <meta name="description" content="Apex Signature Trading and Supplies Ltd supplies genuine ATM parts (NCR, Hyosung, Diebold Nixdorf), computer equipment, and professional banking device repairs across Nigeria. Fast, accurate, and reliable.">
   
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
   <!-- Tailwind CSS via Play CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -13,18 +15,23 @@
       theme: {
         extend: {
           colors: {
+            brand: {
+              blue: '#0046BE',
+              cyan: '#00A3FF',
+              dark: '#002579',
+            },
             maroon: {
-              50: '#fef2f2',
-              100: '#fee2e2',
-              200: '#fecaca',
-              300: '#fca5a5',
-              400: '#ef4444',
-              500: '#990000',
-              600: '#800000',
-              700: '#660000',
-              800: '#4d0000',
-              900: '#330000',
-              950: '#1a0000',
+              50: '#eef6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#7dd3fc',
+              400: '#38bdf8',
+              500: '#0099ff',
+              600: '#0046be',
+              700: '#0035a0',
+              800: '#002579',
+              900: '#001a59',
+              950: '#000d33',
             }
           },
           fontFamily: {
@@ -50,34 +57,29 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
         <!-- Logo -->
-        <a href="index.html" class="flex items-center space-x-3 group">
-          <div class="p-2.5 bg-maroon-600 rounded-lg text-white shadow-lg shadow-maroon-900/30 group-hover:bg-maroon-500 transition-colors">
-            <i data-lucide="shield-check" class="h-6 w-6"></i>
-          </div>
-          <div>
-            <span class="block text-lg font-bold text-white tracking-wide uppercase group-hover:text-maroon-400 transition-colors">Apex Signature</span>
-            <span class="block text-xxs text-zinc-400 font-medium tracking-widest uppercase -mt-1">Trading & Supplies</span>
-          </div>
+        <a href="index.html" class="flex items-center space-x-3 group py-1">
+          <img src="assets/images/logo-white.svg" alt="Apex Signature Logo" class="h-10 sm:h-12 w-auto transition-transform group-hover:scale-105">
         </a>
 
         <!-- Desktop Navigation -->
-        <nav class="hidden md:flex space-x-8 text-sm font-medium">
+        <nav class="hidden lg:flex space-x-7 text-sm font-medium">
           <a href="index.html" class="text-maroon-400 border-b-2 border-maroon-500 pb-1 px-1 transition-all">Home</a>
           <a href="about.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">About Us</a>
           <a href="products.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">ATM Parts & Supply</a>
           <a href="services.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Repair & Support</a>
+          <a href="training.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Training & Consulting</a>
           <a href="contact.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Contact Us</a>
         </nav>
 
         <!-- CTA Header Button -->
-        <div class="hidden md:flex items-center space-x-4">
+        <div class="hidden lg:flex items-center space-x-4">
           <a href="contact.html" class="px-5 py-2.5 bg-maroon-600 text-white rounded-lg font-semibold text-sm hover:bg-maroon-500 shadow-md shadow-maroon-950/50 hover:shadow-maroon-500/20 transition-all hover-lift">
             Request a Quote
           </a>
         </div>
 
         <!-- Mobile menu button -->
-        <div class="md:hidden flex items-center">
+        <div class="lg:hidden flex items-center">
           <button id="mobile-menu-btn" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-zinc-400 hover:text-white hover:bg-zinc-900 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false">
             <span class="sr-only">Open main menu</span>
             <i data-lucide="menu" id="menu-icon-open" class="h-6 w-6"></i>
@@ -88,12 +90,13 @@
     </div>
 
     <!-- Mobile Menu, show/hide based on menu state. -->
-    <div class="hidden md:hidden bg-zinc-950/95 border-b border-zinc-800" id="mobile-menu">
+    <div class="hidden lg:hidden bg-zinc-950/95 border-b border-zinc-800" id="mobile-menu">
       <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-base font-semibold">
         <a href="index.html" class="bg-maroon-600/20 text-maroon-400 block px-3 py-3 rounded-md">Home</a>
         <a href="about.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">About Us</a>
         <a href="products.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">ATM Parts & Supply</a>
         <a href="services.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Repair & Support</a>
+        <a href="training.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Training & Consulting</a>
         <a href="contact.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Contact Us</a>
         <a href="contact.html" class="w-full text-center block bg-maroon-600 text-white mt-4 px-4 py-3 rounded-md shadow-md">Request a Quote</a>
       </div>
@@ -136,14 +139,14 @@
         <!-- Right Image Column -->
         <div class="lg:col-span-5 relative mt-6 lg:mt-0 animate-on-scroll animation-delay-200">
           <div class="relative mx-auto max-w-md lg:max-w-none rounded-2xl overflow-hidden shadow-2xl accent-glow border border-zinc-800 p-2 bg-zinc-950/60">
-            <img src="assets/images/hero_atm_repair.png" alt="Apex Signature ATM Repair Service" class="w-full h-auto rounded-xl object-cover hover:scale-105 transition-transform duration-700">
-            <div class="absolute bottom-4 left-4 right-4 p-4 rounded-xl glass-card-dark text-slate-100 flex items-center space-x-4 border border-white/5">
-              <div class="p-3 bg-maroon-600 rounded-lg text-white">
+            <img src="assets/images/hero_atm_repair.png" alt="Apex Signature ATM Repair Service" class="w-full h-80 sm:h-96 lg:h-[430px] rounded-xl object-cover object-top hover:scale-105 transition-transform duration-700">
+            <div class="absolute bottom-4 left-4 right-4 p-4 rounded-xl glass-card-dark text-slate-100 flex items-center space-x-4 border border-white/10 shadow-xl backdrop-blur-md">
+              <div class="p-3 bg-maroon-600 rounded-lg text-white shadow-md shadow-maroon-900/40">
                 <i data-lucide="wrench" class="h-6 w-6"></i>
               </div>
               <div>
                 <p class="text-xs text-maroon-400 uppercase tracking-widest font-semibold">Minimizing Downtime</p>
-                <p class="text-sm font-bold">Nigeria's Trusted Repair Partner</p>
+                <p class="text-sm font-bold">Certified Field Engineering Support</p>
               </div>
             </div>
           </div>
@@ -171,6 +174,26 @@
         <div class="text-xl font-extrabold text-zinc-500 tracking-wider hover:text-white transition-colors cursor-default">DIEBOLD NIXDORF</div>
         <div class="text-xl font-extrabold text-zinc-500 tracking-wider hover:text-white transition-colors cursor-default">GRG</div>
         <div class="text-xl font-extrabold text-zinc-500 tracking-wider hover:text-white transition-colors cursor-default">VORTEX</div>
+      </div>
+    </div>
+
+    <!-- ATM Brands Visual Showcase -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
+      <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-zinc-800 bg-zinc-900 group">
+        <img src="assets/images/atm_brands_lineup.jpg" alt="Supported ATM Machine Brands - Hyosung, NCR, GRG, Diebold Nixdorf, Vortex" class="w-full h-64 sm:h-80 md:h-96 object-cover object-center group-hover:scale-105 transition-transform duration-700">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+        <div class="absolute bottom-0 inset-x-0 p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div>
+            <div class="inline-flex items-center space-x-2 bg-maroon-600/30 text-maroon-300 px-3 py-1 rounded-full text-xxs font-extrabold uppercase tracking-widest border border-maroon-500/40 mb-2">
+              Multi-OEM Compatible Distribution
+            </div>
+            <h4 class="text-xl sm:text-2xl font-extrabold text-white">HYOSUNG • NCR • GRG BANKING • DIEBOLD NIXDORF • VORTEX</h4>
+            <p class="text-xs text-zinc-400 mt-1 font-light max-w-2xl">We stock, supply, and service genuine and compatible cash dispensers, card readers, EPP keypads, power modules, and receipt printers for all major banking ATM models.</p>
+          </div>
+          <a href="products.html" class="px-6 py-3 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all shadow-lg shadow-maroon-950/60 flex-shrink-0 hover-lift">
+            Browse ATM Parts Catalog
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -242,23 +265,23 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <!-- ATM Parts Card -->
+        <!-- ATM Parts & Maintenance Card -->
         <div class="bg-white rounded-2xl overflow-hidden border border-zinc-200 shadow-md flex flex-col justify-between hover-lift animate-on-scroll">
           <div>
             <div class="h-48 overflow-hidden relative">
-              <img src="assets/images/atm_parts_display.png" alt="ATM Parts Supply" class="w-full h-full object-cover">
+              <img src="assets/images/atm_field_maintenance_outdoor.jpg" alt="ATM Repairs and On-Site Field Maintenance" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500">
               <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-              <span class="absolute bottom-4 left-4 bg-maroon-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Parts Supply</span>
+              <span class="absolute bottom-4 left-4 bg-maroon-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Field Maintenance & Parts</span>
             </div>
             <div class="p-6">
-              <h4 class="text-xl font-bold text-zinc-900 mb-3">ATM Parts Supply</h4>
+              <h4 class="text-xl font-bold text-zinc-900 mb-3">ATM Parts & Field Maintenance</h4>
               <p class="text-zinc-500 text-sm mb-4 leading-relaxed">
-                We supply genuine and high-quality compatible ATM components for NCR, Hyosung, Diebold Nixdorf, GRG, and Vortex. All components are verified for performance.
+                Genuine ATM components and on-site repair services for NCR, Hyosung, Diebold Nixdorf, GRG, and Vortex. Reducing downtime across Nigeria.
               </p>
               <ul class="space-y-2 text-sm text-zinc-600">
-                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> Card Readers & pin pads</li>
-                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> Cash Dispensers & sensors</li>
-                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> Receipt Printers & rollers</li>
+                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> Cash Dispensers, Cassettes & Belts</li>
+                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> Card Readers, EPP Keypads & Displays</li>
+                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> Certified On-Site Field Maintenance</li>
               </ul>
             </div>
           </div>
@@ -274,25 +297,25 @@
         <div class="bg-white rounded-2xl overflow-hidden border border-zinc-200 shadow-md flex flex-col justify-between hover-lift animate-on-scroll animation-delay-200">
           <div>
             <div class="h-48 overflow-hidden relative">
-              <img src="assets/images/computer_equipment.png" alt="Computer Equipment Supply" class="w-full h-full object-cover">
+              <img src="assets/images/desktop_laptop_setup.jpg" alt="Computer Equipment & Setup" class="w-full h-full object-cover object-center">
               <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-              <span class="absolute bottom-4 left-4 bg-maroon-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">IT Distribution</span>
+              <span class="absolute bottom-4 left-4 bg-maroon-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">IT Systems & Setup</span>
             </div>
             <div class="p-6">
-              <h4 class="text-xl font-bold text-zinc-900 mb-3">Computer Systems & Accessories</h4>
+              <h4 class="text-xl font-bold text-zinc-900 mb-3">Computer & Laptop Systems</h4>
               <p class="text-zinc-500 text-sm mb-4 leading-relaxed">
-                Reliable computer hardware and network accessories for offices, corporate organizations, IT providers, schools, and financial institutions.
+                Reliable corporate desktop towers, laptops, monitors, chargers, batteries, and networking accessories for offices and institutions.
               </p>
               <ul class="space-y-2 text-sm text-zinc-600">
-                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> Laptops & Desktop Systems</li>
-                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> Networking & Storage Devices</li>
-                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> Accessories & Peripherals</li>
+                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> HP, Dell & Lenovo Desktops & Laptops</li>
+                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> Complete Chargers, RAM & SSD Accessories</li>
+                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> Office Workstation Deployment & Setup</li>
               </ul>
             </div>
           </div>
           <div class="p-6 pt-0">
             <a href="products.html#computer-equipment" class="w-full inline-flex items-center justify-center px-4 py-2.5 bg-zinc-950 text-white rounded-lg text-sm font-semibold hover:bg-zinc-900 transition-colors">
-              View IT Catalog
+              View Computer Catalog
               <i data-lucide="arrow-right" class="ml-2 h-4 w-4"></i>
             </a>
           </div>
@@ -302,27 +325,93 @@
         <div class="bg-white rounded-2xl overflow-hidden border border-zinc-200 shadow-md flex flex-col justify-between hover-lift animate-on-scroll animation-delay-400">
           <div>
             <div class="h-48 overflow-hidden relative">
-              <img src="assets/images/repair_workshop.png" alt="Device Repair Workshop" class="w-full h-full object-cover">
+              <img src="assets/images/motherboard_soldering_repair.jpg" alt="Computer & Motherboard Repair" class="w-full h-full object-cover object-top">
               <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-              <span class="absolute bottom-4 left-4 bg-maroon-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Device Repair</span>
+              <span class="absolute bottom-4 left-4 bg-maroon-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Board Level Repair</span>
             </div>
             <div class="p-6">
-              <h4 class="text-xl font-bold text-zinc-900 mb-3">Bank Equipment Repair</h4>
+              <h4 class="text-xl font-bold text-zinc-900 mb-3">Computer & Laptop Repairs</h4>
               <p class="text-zinc-500 text-sm mb-4 leading-relaxed">
-                Expert repairs to restore critical machinery fast. We repair biometric scanners, document scanners, thermal receipt printers, and industrial UPS modules.
+                Expert chip-level motherboard micro-soldering, laptop screen replacement, CPU fan fixes, and hardware diagnostic services.
               </p>
               <ul class="space-y-2 text-sm text-zinc-600">
-                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> BVN & Biometric Scanner Repair</li>
-                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> Epson & Document Printer Repair</li>
-                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> UPS Repair & Maintenance</li>
+                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> Motherboard Soldering & Power IC Repair</li>
+                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> Laptop Screen, Battery & DC Jack Fixes</li>
+                <li class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-600 mr-2 flex-shrink-0"></i> BVN Scanners & Banking Device Repair</li>
               </ul>
             </div>
           </div>
           <div class="p-6 pt-0">
-            <a href="services.html" class="w-full inline-flex items-center justify-center px-4 py-2.5 bg-zinc-950 text-white rounded-lg text-sm font-semibold hover:bg-zinc-900 transition-colors">
+            <a href="services.html" class="w-full inline-flex items-center justify-center px-4 py-2.5 bg-maroon-600 text-white rounded-lg text-sm font-semibold hover:bg-maroon-500 transition-colors shadow-md">
               Explore Repair Services
               <i data-lucide="arrow-right" class="ml-2 h-4 w-4"></i>
             </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Computer & Laptop Repairs Featured Operations Gallery on Index -->
+  <section class="py-16 bg-zinc-950 text-white border-t border-zinc-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-maroon-400">Technical Expertise in Action</span>
+          <h3 class="text-3xl font-extrabold text-white tracking-tight mt-1">Computer & Laptop Repair Operations</h3>
+        </div>
+        <a href="services.html" class="mt-4 md:mt-0 text-xs font-bold text-maroon-400 hover:text-maroon-300 flex items-center">
+          View All Technical Services <i data-lucide="arrow-right" class="ml-1.5 h-4 w-4"></i>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Photo 1: Motherboard Soldering -->
+        <div class="bg-zinc-900 rounded-xl overflow-hidden border border-zinc-800 shadow-xl hover-lift group">
+          <div class="h-56 overflow-hidden relative">
+            <img src="assets/images/motherboard_soldering_repair.jpg" alt="Motherboard Micro Soldering" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-90"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <span class="text-xxs font-extrabold text-maroon-400 uppercase tracking-widest block">Micro-Soldering</span>
+              <p class="text-sm font-bold text-white">Motherboard & Power IC Repair</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 2: Laptop Hardware Repair -->
+        <div class="bg-zinc-900 rounded-xl overflow-hidden border border-zinc-800 shadow-xl hover-lift group">
+          <div class="h-56 overflow-hidden relative">
+            <img src="assets/images/laptop_hardware_repair.jpg" alt="Laptop Component Repair" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-90"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <span class="text-xxs font-extrabold text-sky-400 uppercase tracking-widest block">Laptop Hardware</span>
+              <p class="text-sm font-bold text-white">Mainboard & Component Servicing</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 3: Computer & Laptop Accessories Infographic -->
+        <div class="bg-zinc-900 rounded-xl overflow-hidden border border-zinc-800 shadow-xl hover-lift group">
+          <div class="h-56 overflow-hidden relative bg-white">
+            <img src="assets/images/computer_laptop_accessories_catalog.jpg" alt="Accessories Catalog" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-90"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <span class="text-xxs font-extrabold text-emerald-400 uppercase tracking-widest block">Accessories</span>
+              <p class="text-sm font-bold text-white">Batteries, Chargers, RAM & SSDs</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 4: Desktop PC & Laptop Workstation Setup -->
+        <div class="bg-zinc-900 rounded-xl overflow-hidden border border-zinc-800 shadow-xl hover-lift group">
+          <div class="h-56 overflow-hidden relative">
+            <img src="assets/images/desktop_laptop_setup.jpg" alt="Desktop PC Setup" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-90"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <span class="text-xxs font-extrabold text-amber-400 uppercase tracking-widest block">Corporate IT</span>
+              <p class="text-sm font-bold text-white">Workstation & Office PC Deployment</p>
+            </div>
           </div>
         </div>
       </div>
@@ -475,10 +564,7 @@
         <!-- Brand Info -->
         <div class="space-y-4">
           <div class="flex items-center space-x-3 text-white">
-            <div class="p-2 bg-maroon-600 rounded text-white">
-              <i data-lucide="shield-check" class="h-5 w-5"></i>
-            </div>
-            <span class="font-extrabold text-base uppercase tracking-wider">Apex Signature</span>
+            <img src="assets/images/logo-white.svg" alt="Apex Signature Logo" class="h-10 w-auto">
           </div>
           <p class="text-xs leading-relaxed text-zinc-400 font-light">
             Apex Signature Trading and Supplies Ltd is an established, CAC-registered supplier specializing in genuine ATM parts, IT equipment, and banking device repairs.
@@ -495,7 +581,7 @@
             <li><a href="products.html" class="hover:text-maroon-400 transition-colors">ATM Parts Supply</a></li>
             <li><a href="products.html#computer-equipment" class="hover:text-maroon-400 transition-colors">Computer Systems</a></li>
             <li><a href="services.html" class="hover:text-maroon-400 transition-colors">Banking Device Repair</a></li>
-            <li><a href="services.html#diagnostics" class="hover:text-maroon-400 transition-colors">Technical Consulting</a></li>
+            <li><a href="training.html" class="hover:text-maroon-400 transition-colors">Training & Consulting</a></li>
           </ul>
         </div>
 
@@ -507,6 +593,7 @@
             <li><a href="about.html" class="hover:text-maroon-400 transition-colors">About Corporate</a></li>
             <li><a href="products.html" class="hover:text-maroon-400 transition-colors">Hardware Catalog</a></li>
             <li><a href="services.html" class="hover:text-maroon-400 transition-colors">Services Portfolio</a></li>
+            <li><a href="training.html" class="hover:text-maroon-400 transition-colors">Training & Consulting</a></li>
             <li><a href="contact.html" class="hover:text-maroon-400 transition-colors">Contact / Quotes</a></li>
           </ul>
         </div>

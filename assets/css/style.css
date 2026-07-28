@@ -4,13 +4,13 @@
 */
 
 :root {
-  --primary-dark: #000000;
-  --primary-light: #09090b;
-  --accent-maroon: #800000;
-  --accent-maroon-light: #a30000;
-  --accent-gold: #f59e0b;
-  --accent-gold-light: #fbbf24;
-  --slate-text: #71717a;
+  --primary-dark: #090d16;
+  --primary-light: #0f172a;
+  --accent-blue: #0046be;
+  --accent-blue-light: #2563eb;
+  --accent-cyan: #00a3ff;
+  --accent-cyan-light: #38bdf8;
+  --slate-text: #64748b;
   --light-bg: #ffffff;
 }
 
@@ -40,7 +40,7 @@ body {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--accent-maroon);
+  background: var(--accent-blue);
 }
 
 /* Glassmorphism Classes */
@@ -98,7 +98,7 @@ body {
 }
 
 .accent-glow {
-  box-shadow: 0 0 40px -10px rgba(128, 0, 0, 0.35);
+  box-shadow: 0 0 40px -10px rgba(0, 70, 190, 0.35);
 }
 
 /* Hover Micro-interactions */
@@ -157,13 +157,13 @@ body {
 
 /* Tab Switching Active Styles */
 .tab-btn.active {
-  background-color: rgba(128, 0, 0, 0.08) !important;
-  color: var(--accent-maroon) !important;
-  border-color: var(--accent-maroon) !important;
+  background-color: rgba(0, 70, 190, 0.08) !important;
+  color: var(--accent-blue) !important;
+  border-color: var(--accent-blue) !important;
 }
 
 .tab-btn:hover {
-  color: var(--accent-maroon) !important;
-  border-color: var(--accent-maroon) !important;
-  background-color: rgba(128, 0, 0, 0.03) !important;
+  color: var(--accent-blue) !important;
+  border-color: var(--accent-blue) !important;
+  background-color: rgba(0, 70, 190, 0.03) !important;
 }

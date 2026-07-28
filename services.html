@@ -6,6 +6,8 @@
   <title>Repair Services & Technical Support - Apex Signature</title>
   <meta name="description" content="Expert repairs for banking hardware: BVN scanners, Epson teller printers, document scanners, UPS systems, and biometric clocks. Custom diagnostic support.">
   
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
   <!-- Tailwind CSS via Play CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -13,18 +15,23 @@
       theme: {
         extend: {
           colors: {
+            brand: {
+              blue: '#0046BE',
+              cyan: '#00A3FF',
+              dark: '#002579',
+            },
             maroon: {
-              50: '#fef2f2',
-              100: '#fee2e2',
-              200: '#fecaca',
-              300: '#fca5a5',
-              400: '#ef4444',
-              500: '#990000',
-              600: '#800000',
-              700: '#660000',
-              800: '#4d0000',
-              900: '#330000',
-              950: '#1a0000',
+              50: '#eef6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#7dd3fc',
+              400: '#38bdf8',
+              500: '#0099ff',
+              600: '#0046be',
+              700: '#0035a0',
+              800: '#002579',
+              900: '#001a59',
+              950: '#000d33',
             }
           },
           fontFamily: {
@@ -50,34 +57,29 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
         <!-- Logo -->
-        <a href="index.html" class="flex items-center space-x-3 group">
-          <div class="p-2.5 bg-maroon-600 rounded-lg text-white shadow-lg shadow-maroon-900/30 group-hover:bg-maroon-500 transition-colors">
-            <i data-lucide="shield-check" class="h-6 w-6"></i>
-          </div>
-          <div>
-            <span class="block text-lg font-bold text-white tracking-wide uppercase group-hover:text-maroon-400 transition-colors">Apex Signature</span>
-            <span class="block text-xxs text-zinc-400 font-medium tracking-widest uppercase -mt-1">Trading & Supplies</span>
-          </div>
+        <a href="index.html" class="flex items-center space-x-3 group py-1">
+          <img src="assets/images/logo-white.svg" alt="Apex Signature Logo" class="h-10 sm:h-12 w-auto transition-transform group-hover:scale-105">
         </a>
 
         <!-- Desktop Navigation -->
-        <nav class="hidden md:flex space-x-8 text-sm font-medium">
+        <nav class="hidden lg:flex space-x-7 text-sm font-medium">
           <a href="index.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Home</a>
           <a href="about.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">About Us</a>
           <a href="products.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">ATM Parts & Supply</a>
           <a href="services.html" class="text-maroon-400 border-b-2 border-maroon-500 pb-1 px-1 transition-all">Repair & Support</a>
+          <a href="training.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Training & Consulting</a>
           <a href="contact.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Contact Us</a>
         </nav>
 
         <!-- CTA Header Button -->
-        <div class="hidden md:flex items-center space-x-4">
+        <div class="hidden lg:flex items-center space-x-4">
           <a href="contact.html" class="px-5 py-2.5 bg-maroon-600 text-white rounded-lg font-semibold text-sm hover:bg-maroon-500 shadow-md shadow-maroon-950/50 hover:shadow-maroon-500/20 transition-all hover-lift">
             Request a Quote
           </a>
         </div>
 
         <!-- Mobile menu button -->
-        <div class="md:hidden flex items-center">
+        <div class="lg:hidden flex items-center">
           <button id="mobile-menu-btn" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-zinc-400 hover:text-white hover:bg-zinc-900 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false">
             <span class="sr-only">Open main menu</span>
             <i data-lucide="menu" id="menu-icon-open" class="h-6 w-6"></i>
@@ -88,12 +90,13 @@
     </div>
 
     <!-- Mobile Menu -->
-    <div class="hidden md:hidden bg-zinc-950/95 border-b border-zinc-800" id="mobile-menu">
+    <div class="hidden lg:hidden bg-zinc-950/95 border-b border-zinc-800" id="mobile-menu">
       <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-base font-semibold">
         <a href="index.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Home</a>
         <a href="about.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">About Us</a>
         <a href="products.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">ATM Parts & Supply</a>
         <a href="services.html" class="bg-maroon-600/20 text-maroon-400 block px-3 py-3 rounded-md">Repair & Support</a>
+        <a href="training.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Training & Consulting</a>
         <a href="contact.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Contact Us</a>
         <a href="contact.html" class="w-full text-center block bg-maroon-600 text-white mt-4 px-4 py-3 rounded-md shadow-md">Request a Quote</a>
       </div>
@@ -124,7 +127,34 @@
             </p>
           </div>
 
-          <div class="space-y-6">
+            <!-- On-Site ATM Repairs & Field Maintenance (Featured) -->
+            <div class="p-6 bg-white rounded-xl border border-zinc-200/80 shadow-sm flex items-start space-x-4 hover-lift border-l-4 border-l-maroon-600">
+              <div class="p-3 bg-maroon-100 text-maroon-600 rounded-lg flex-shrink-0">
+                <i data-lucide="wrench" class="h-6 w-6"></i>
+              </div>
+              <div>
+                <div class="flex items-center space-x-2">
+                  <h4 class="text-lg font-bold text-zinc-900">ATM Repairs & On-Site Field Maintenance</h4>
+                  <span class="bg-maroon-600 text-white text-[10px] font-extrabold px-2 py-0.5 rounded-full uppercase tracking-wider">Field Engineering</span>
+                </div>
+                <p class="text-xs text-zinc-500 mt-1 leading-relaxed">Comprehensive on-site ATM repair, vault & cassette module servicing, cash dispenser overhaul, card reader calibration, EPP pin pad replacement, and preventative maintenance for NCR, Hyosung, and Diebold Nixdorf terminals.</p>
+              </div>
+            </div>
+
+            <!-- Computer & Laptop Repairs (Featured) -->
+            <div class="p-6 bg-white rounded-xl border border-zinc-200/80 shadow-sm flex items-start space-x-4 hover-lift border-l-4 border-l-sky-600">
+              <div class="p-3 bg-sky-100 text-sky-600 rounded-lg flex-shrink-0">
+                <i data-lucide="laptop" class="h-6 w-6"></i>
+              </div>
+              <div>
+                <div class="flex items-center space-x-2">
+                  <h4 class="text-lg font-bold text-zinc-900">Computer & Laptop Repairs</h4>
+                  <span class="bg-sky-600 text-white text-[10px] font-extrabold px-2 py-0.5 rounded-full uppercase tracking-wider">High Demand</span>
+                </div>
+                <p class="text-xs text-zinc-500 mt-1 leading-relaxed">Motherboard micro-soldering, CPU cooling fan replacement, laptop screen & keyboard fixes, RAM/SSD hardware upgrades, power IC diagnostics, and complete desktop workstation maintenance.</p>
+              </div>
+            </div>
+
             <!-- BVN Scanner Repair -->
             <div class="p-6 bg-white rounded-xl border border-zinc-200/80 shadow-sm flex items-start space-x-4 hover-lift">
               <div class="p-3 bg-maroon-100 text-maroon-600 rounded-lg flex-shrink-0">
@@ -246,6 +276,122 @@
     </div>
   </section>
 
+  <!-- ATM Repairs & On-Site Field Engineering Showcase Section -->
+  <section class="py-20 bg-black text-white border-t border-zinc-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-maroon-400">Certified Field Engineering Uptime</h2>
+        <h3 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">ATM Repairs & On-Site Field Maintenance</h3>
+        <p class="text-zinc-400 text-sm font-light leading-relaxed">Apex Signature provides certified on-site ATM repairs, preventative maintenance, safe cassette module overhaul, dispenser belt & sensor replacement, and terminal logic board troubleshooting for financial institutions across Nigeria.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- ATM Card 1: On-Site Outdoor Field Maintenance -->
+        <div class="bg-zinc-900/90 rounded-2xl overflow-hidden border border-zinc-800 shadow-2xl flex flex-col sm:flex-row hover-lift group">
+          <div class="sm:w-1/2 relative h-72 sm:h-auto overflow-hidden">
+            <img src="assets/images/atm_field_maintenance_outdoor.jpg" alt="ATM On-Site Field Maintenance" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-3 left-3 bg-maroon-600/90 text-white text-xxs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider backdrop-blur-sm shadow-md">On-Site Maintenance</div>
+          </div>
+          <div class="sm:w-1/2 p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <h4 class="text-xl font-bold text-white group-hover:text-maroon-400 transition-colors">On-Site ATM Vault & Field Servicing</h4>
+              <p class="text-xs text-zinc-400 mt-2.5 leading-relaxed font-light">On-site field engineers handling safe cassette modules, cash dispenser belt alignment, lock mechanism repairs, sensor cleaning, and weatherproofing for outdoor walk-up and lobby ATMs.</p>
+            </div>
+            <div class="pt-4 border-t border-zinc-800/80 flex items-center justify-between text-xs text-maroon-400 font-semibold">
+              <span>NCR • Hyosung • Diebold Nixdorf</span>
+              <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- ATM Card 2: Indoor Terminal Electronics & Display Repair -->
+        <div class="bg-zinc-900/90 rounded-2xl overflow-hidden border border-zinc-800 shadow-2xl flex flex-col sm:flex-row hover-lift group">
+          <div class="sm:w-1/2 relative h-72 sm:h-auto overflow-hidden">
+            <img src="assets/images/atm_repair_technician_indoor.jpg" alt="ATM Terminal Electronics Repair" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-3 left-3 bg-sky-500/90 text-white text-xxs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider backdrop-blur-sm shadow-md">Terminal Electronics</div>
+          </div>
+          <div class="sm:w-1/2 p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <h4 class="text-xl font-bold text-white group-hover:text-maroon-400 transition-colors">Terminal Electronics & Logic Board Repair</h4>
+              <p class="text-xs text-zinc-400 mt-2.5 leading-relaxed font-light">Main processor board troubleshooting, touch display controller fixes, EPP keypad replacements, card reader head cleaning, and receipt printer gear mechanism servicing.</p>
+            </div>
+            <div class="pt-4 border-t border-zinc-800/80 flex items-center justify-between text-xs text-maroon-400 font-semibold">
+              <span>Bench Testing & Diagnostics</span>
+              <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Computer & Laptop Repair Laboratory Showcase Section -->
+  <section class="py-20 bg-zinc-950 text-white border-t border-zinc-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-maroon-400">Component-Level Engineering</h2>
+        <h3 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Computer & Laptop Repair Operations</h3>
+        <p class="text-zinc-400 text-sm font-light leading-relaxed">Our certified repair technicians operate advanced micro-soldering stations, diagnostic power supplies, and thermal equipment to diagnose and repair motherboards, laptops, and workstation hardware for corporate clients across Nigeria.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Repair Card 1: Motherboard Soldering -->
+        <div class="bg-zinc-900/90 rounded-2xl overflow-hidden border border-zinc-800 shadow-2xl flex flex-col hover-lift group">
+          <div class="relative h-64 overflow-hidden">
+            <img src="assets/images/motherboard_soldering_repair.jpg" alt="Motherboard Micro-Soldering Repair" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-3 left-3 bg-maroon-600/90 text-white text-xxs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider backdrop-blur-sm shadow-md">Micro-Soldering</div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h4 class="text-xl font-bold text-white group-hover:text-maroon-400 transition-colors">Motherboard & CPU Fan Repairs</h4>
+              <p class="text-xs text-zinc-400 mt-2.5 leading-relaxed font-light">Precision chip-level micro-soldering, power supply line trace repairs, heatsink thermal overhaul, CPU fan replacements, and short circuit troubleshooting on PC and server mainboards.</p>
+            </div>
+            <div class="pt-4 border-t border-zinc-800/80 flex items-center justify-between text-xs text-maroon-400 font-semibold">
+              <span>Chipset & IC Level Diagnostics</span>
+              <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Repair Card 2: Laptop Component Repair -->
+        <div class="bg-zinc-900/90 rounded-2xl overflow-hidden border border-zinc-800 shadow-2xl flex flex-col hover-lift group">
+          <div class="relative h-64 overflow-hidden">
+            <img src="assets/images/laptop_hardware_repair.jpg" alt="Laptop Component & Board Repair" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-3 left-3 bg-sky-500/90 text-white text-xxs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider backdrop-blur-sm shadow-md">Laptop Hardware</div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h4 class="text-xl font-bold text-white group-hover:text-maroon-400 transition-colors">Laptop Hardware & Screen Repair</h4>
+              <p class="text-xs text-zinc-400 mt-2.5 leading-relaxed font-light">Complete laptop teardowns, motherboard IC repairs, screen display panel & ribbon replacements, DC power jack solder repair, liquid damage treatment, and keyboard fixes.</p>
+            </div>
+            <div class="pt-4 border-t border-zinc-800/80 flex items-center justify-between text-xs text-maroon-400 font-semibold">
+              <span>HP, Dell, Lenovo, Asus & Mac</span>
+              <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Repair Card 3: Desktop Setup & Maintenance -->
+        <div class="bg-zinc-900/90 rounded-2xl overflow-hidden border border-zinc-800 shadow-2xl flex flex-col hover-lift group">
+          <div class="relative h-64 overflow-hidden">
+            <img src="assets/images/desktop_laptop_setup.jpg" alt="Desktop PC Setup & Deployment" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-3 left-3 bg-emerald-600/90 text-white text-xxs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider backdrop-blur-sm shadow-md">Desktop Setup</div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h4 class="text-xl font-bold text-white group-hover:text-maroon-400 transition-colors">Desktop PC & Office Workstation Setup</h4>
+              <p class="text-xs text-zinc-400 mt-2.5 leading-relaxed font-light">Complete desktop computer setup, dual-monitor workstation deployments, OS installation, high-speed RAM & NVMe SSD performance upgrades, and corporate maintenance contracts.</p>
+            </div>
+            <div class="pt-4 border-t border-zinc-800/80 flex items-center justify-between text-xs text-maroon-400 font-semibold">
+              <span>Enterprise IT Deployments</span>
+              <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Device Repair Request Section -->
   <section class="py-16 bg-white border-t border-zinc-200">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -254,15 +400,18 @@
           <div class="p-2.5 bg-maroon-100 text-maroon-600 rounded-lg">
             <i data-lucide="wrench" class="h-5 w-5"></i>
           </div>
-          <h4 class="text-2xl font-extrabold text-zinc-900 tracking-tight">Request Device Repair</h4>
+          <h4 class="text-2xl font-extrabold text-zinc-900 tracking-tight">Request Device or PC Repair</h4>
         </div>
-        <p class="text-xs text-zinc-500 mb-6 -mt-2">Provide your faulty device details. We support major brands, calibrate sensors, and offer bench-testing.</p>
+        <p class="text-xs text-zinc-500 mb-6 -mt-2">Provide your faulty device details. We repair laptop motherboards, desktop PCs, passbook printers, scanners, and UPS units.</p>
 
         <form id="repair-request-form" class="space-y-4">
           <div>
-            <label for="repair-product-type" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Product Type *</label>
+            <label for="repair-product-type" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Product / Service Type *</label>
             <select id="repair-product-type" name="repair-product-type" required class="w-full px-4 py-3 bg-white border border-zinc-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-maroon-500 focus:border-maroon-500 transition-all">
-              <option value="" disabled selected>Select Device Type...</option>
+              <option value="" disabled selected>Select Repair Type...</option>
+              <option value="laptop-repair">Laptop Hardware & Motherboard Repair</option>
+              <option value="desktop-repair">Desktop PC & Workstation Repair</option>
+              <option value="micro-soldering">Motherboard Micro-Soldering & IC Repair</option>
               <option value="bvn-scanner">BVN Biometric Scanner</option>
               <option value="teller-printer">Epson Teller / Passbook Printer</option>
               <option value="document-scanner">Document Scanner</option>
@@ -400,10 +549,7 @@
         <!-- Brand Info -->
         <div class="space-y-4">
           <div class="flex items-center space-x-3 text-white">
-            <div class="p-2 bg-maroon-600 rounded text-white">
-              <i data-lucide="shield-check" class="h-5 w-5"></i>
-            </div>
-            <span class="font-extrabold text-base uppercase tracking-wider">Apex Signature</span>
+            <img src="assets/images/logo-white.svg" alt="Apex Signature Logo" class="h-10 w-auto">
           </div>
           <p class="text-xs leading-relaxed text-zinc-400 font-light">
             Apex Signature Trading and Supplies Ltd is an established, CAC-registered supplier specializing in genuine ATM parts, IT equipment, and banking device repairs.
