@@ -69,7 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // --- Product Tab Filtering (products.html) ---
-  const tabBtns = document.querySelectorAll('.tab-btn');
+  const tabBtns = document.querySelectorAll('.tab-filter-btn');
   const productCards = document.querySelectorAll('.product-card');
 
   if (tabBtns.length > 0 && productCards.length > 0) {
@@ -293,7 +293,16 @@ document.addEventListener('DOMContentLoaded', () => {
       `;
     }
 
-    setTimeout(() => {
+    const action = e.target.action || "https://formspree.io/f/mgawqbko";
+    const method = e.target.method || "POST";
+
+    fetch(action, {
+      method: method,
+      body: formData,
+      headers: {
+        'Accept': 'application/json'
+      }
+    }).then(response => {
       if (submitBtn) {
         submitBtn.disabled = false;
         submitBtn.innerHTML = originalBtnText;
@@ -360,25 +369,35 @@ document.addEventListener('DOMContentLoaded', () => {
         const progressBar = document.getElementById('progress-bar');
         const stepIndicators = document.querySelectorAll('.step-indicator');
         
-        stepContainers.forEach((container, idx) => {
-          if (idx === 0) container.classList.remove('hidden');
-          else container.classList.add('hidden');
-        });
+        if (stepContainers.length > 0) {
+          stepContainers.forEach((container, idx) => {
+            if (idx === 0) container.classList.remove('hidden');
+            else container.classList.add('hidden');
+          });
+        }
         if (progressBar) progressBar.style.width = '25%';
-        stepIndicators.forEach((indicator, idx) => {
-          if (idx === 0) {
-            indicator.classList.add('text-maroon-600', 'font-bold');
-            indicator.classList.remove('text-slate-400');
-          } else {
-            indicator.classList.remove('text-maroon-600', 'font-bold');
-            indicator.classList.add('text-slate-400');
-          }
-        });
+        if (stepIndicators.length > 0) {
+          stepIndicators.forEach((indicator, idx) => {
+            if (idx === 0) {
+              indicator.classList.add('text-maroon-600', 'font-bold');
+              indicator.classList.remove('text-slate-400');
+            } else {
+              indicator.classList.remove('text-maroon-600', 'font-bold');
+              indicator.classList.add('text-slate-400');
+            }
+          });
+        }
         if (prevBtn) prevBtn.classList.add('hidden');
         if (nextBtn) nextBtn.classList.remove('hidden');
         if (submitBtn) submitBtn.classList.add('hidden');
       }
-    }, 1200);
+    }).catch(err => {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnText;
+      }
+      alert('Submission failed. Please try again.');
+    });
   };
 
   if (quoteForm) {
