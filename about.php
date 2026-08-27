@@ -64,23 +64,23 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
         <!-- Logo -->
-        <a href="index.html" class="flex items-center space-x-3 group py-1">
+        <a href="index.php" class="flex items-center space-x-3 group py-1">
           <img src="assets/images/logo-white.svg" alt="Apex Signature Logo" class="h-10 sm:h-12 w-auto transition-transform group-hover:scale-105">
         </a>
 
         <!-- Desktop Navigation -->
         <nav class="hidden lg:flex space-x-7 text-sm font-medium">
-          <a href="index.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Home</a>
-          <a href="about.html" class="text-maroon-400 border-b-2 border-maroon-500 pb-1 px-1 transition-all">About Us</a>
-          <a href="atm-parts.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">ATM Parts & Supply</a>
-          <a href="services.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Repair & Support</a>
-          <a href="training.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Training & Consulting</a>
-          <a href="contact.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Contact Us</a>
+          <a href="index.php" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Home</a>
+          <a href="about.php" class="text-maroon-400 border-b-2 border-maroon-500 pb-1 px-1 transition-all">About Us</a>
+          <a href="atm-parts.php" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">ATM Parts & Supply</a>
+          <a href="services.php" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Repair & Support</a>
+          <a href="training.php" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Training & Consulting</a>
+          <a href="contact.php" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Contact Us</a>
         </nav>
 
         <!-- CTA Header Button -->
         <div class="hidden lg:flex items-center space-x-4">
-          <a href="contact.html"
+          <a href="contact.php"
             class="px-5 py-2.5 bg-maroon-600 text-white rounded-lg font-semibold text-sm hover:bg-maroon-500 shadow-md shadow-maroon-950/50 hover:shadow-maroon-500/20 transition-all hover-lift">
             Request a Quote
           </a>
@@ -102,13 +102,13 @@
     <!-- Mobile Menu -->
     <div class="hidden lg:hidden bg-zinc-950/95 border-b border-zinc-800" id="mobile-menu">
       <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-base font-semibold">
-        <a href="index.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Home</a>
-        <a href="about.html" class="bg-maroon-600/20 text-maroon-400 block px-3 py-3 rounded-md">About Us</a>
-        <a href="atm-parts.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">ATM Parts & Supply</a>
-        <a href="services.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Repair & Support</a>
-        <a href="training.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Training & Consulting</a>
-        <a href="contact.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Contact Us</a>
-        <a href="contact.html" class="w-full text-center block bg-maroon-600 text-white mt-4 px-4 py-3 rounded-md shadow-md">Request a Quote</a>
+        <a href="index.php" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Home</a>
+        <a href="about.php" class="bg-maroon-600/20 text-maroon-400 block px-3 py-3 rounded-md">About Us</a>
+        <a href="atm-parts.php" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">ATM Parts & Supply</a>
+        <a href="services.php" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Repair & Support</a>
+        <a href="training.php" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Training & Consulting</a>
+        <a href="contact.php" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Contact Us</a>
+        <a href="contact.php" class="w-full text-center block bg-maroon-600 text-white mt-4 px-4 py-3 rounded-md shadow-md">Request a Quote</a>
       </div>
     </div>
   </header>
@@ -353,7 +353,7 @@
               support, and dependable service.
             </p>
             <div class="pt-4 border-t border-zinc-800 text-center">
-              <a href="contact.html"
+              <a href="contact.php"
                 class="block w-full py-3 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-sm font-bold shadow-md shadow-maroon-950/40 transition-all hover-lift">
                 Initiate Quote Request
               </a>
@@ -386,10 +386,10 @@
         <div>
           <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Our Services</h4>
           <ul class="space-y-2.5 text-sm">
-            <li><a href="atm-parts.html" class="hover:text-maroon-400 transition-colors">ATM Parts Supply</a></li>
-            <li><a href="computer-systems.html" class="hover:text-maroon-400 transition-colors">Computer Systems</a></li>
-            <li><a href="services.html" class="hover:text-maroon-400 transition-colors">Banking Device Repair</a></li>
-            <li><a href="services.html#diagnostics" class="hover:text-maroon-400 transition-colors">Technical Consulting</a></li>
+            <li><a href="atm-parts.php" class="hover:text-maroon-400 transition-colors">ATM Parts Supply</a></li>
+            <li><a href="computer-systems.php" class="hover:text-maroon-400 transition-colors">Computer Systems</a></li>
+            <li><a href="services.php" class="hover:text-maroon-400 transition-colors">Banking Device Repair</a></li>
+            <li><a href="services.php#diagnostics" class="hover:text-maroon-400 transition-colors">Technical Consulting</a></li>
           </ul>
         </div>
 
@@ -397,11 +397,11 @@
         <div>
           <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Quick Navigation</h4>
           <ul class="space-y-2.5 text-sm">
-            <li><a href="index.html" class="hover:text-maroon-400 transition-colors">Home Page</a></li>
-            <li><a href="about.html" class="hover:text-maroon-400 transition-colors">About Corporate</a></li>
-            <li><a href="products.html" class="hover:text-maroon-400 transition-colors">Hardware Catalog</a></li>
-            <li><a href="services.html" class="hover:text-maroon-400 transition-colors">Services Portfolio</a></li>
-            <li><a href="contact.html" class="hover:text-maroon-400 transition-colors">Contact / Quotes</a></li>
+            <li><a href="index.php" class="hover:text-maroon-400 transition-colors">Home Page</a></li>
+            <li><a href="about.php" class="hover:text-maroon-400 transition-colors">About Corporate</a></li>
+            <li><a href="products.php" class="hover:text-maroon-400 transition-colors">Hardware Catalog</a></li>
+            <li><a href="services.php" class="hover:text-maroon-400 transition-colors">Services Portfolio</a></li>
+            <li><a href="contact.php" class="hover:text-maroon-400 transition-colors">Contact / Quotes</a></li>
           </ul>
         </div>
 

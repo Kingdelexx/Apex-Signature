@@ -59,23 +59,23 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
         <!-- Logo -->
-        <a href="index.html" class="flex items-center space-x-3 group py-1">
+        <a href="index.php" class="flex items-center space-x-3 group py-1">
           <img src="assets/images/logo-white.svg" alt="Apex Signature Logo" class="h-10 sm:h-12 w-auto transition-transform group-hover:scale-105">
         </a>
 
         <!-- Desktop Navigation -->
         <nav class="hidden lg:flex space-x-7 text-sm font-medium">
-          <a href="index.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Home</a>
-          <a href="about.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">About Us</a>
-          <a href="atm-parts.html" class="text-maroon-400 border-b-2 border-maroon-500 pb-1 px-1 transition-all">ATM Parts & Supply</a>
-          <a href="services.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Repair & Support</a>
-          <a href="training.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Training & Consulting</a>
-          <a href="contact.html" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Contact Us</a>
+          <a href="index.php" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Home</a>
+          <a href="about.php" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">About Us</a>
+          <a href="atm-parts.php" class="text-maroon-400 border-b-2 border-maroon-500 pb-1 px-1 transition-all">ATM Parts & Supply</a>
+          <a href="services.php" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Repair & Support</a>
+          <a href="training.php" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Training & Consulting</a>
+          <a href="contact.php" class="text-zinc-300 hover:text-white pb-1 px-1 transition-all">Contact Us</a>
         </nav>
 
         <!-- CTA Header Button -->
         <div class="hidden lg:flex items-center space-x-4">
-          <a href="contact.html" class="px-5 py-2.5 bg-maroon-600 text-white rounded-lg font-semibold text-sm hover:bg-maroon-500 shadow-md shadow-maroon-950/50 hover:shadow-maroon-500/20 transition-all hover-lift">
+          <a href="contact.php" class="px-5 py-2.5 bg-maroon-600 text-white rounded-lg font-semibold text-sm hover:bg-maroon-500 shadow-md shadow-maroon-950/50 hover:shadow-maroon-500/20 transition-all hover-lift">
             Request a Quote
           </a>
         </div>
@@ -94,13 +94,13 @@
     <!-- Mobile Menu -->
     <div class="hidden lg:hidden bg-zinc-950/95 border-b border-zinc-800" id="mobile-menu">
       <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-base font-semibold">
-        <a href="index.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Home</a>
-        <a href="about.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">About Us</a>
-        <a href="atm-parts.html" class="bg-maroon-600/20 text-maroon-400 block px-3 py-3 rounded-md">ATM Parts & Supply</a>
-        <a href="services.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Repair & Support</a>
-        <a href="training.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Training & Consulting</a>
-        <a href="contact.html" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Contact Us</a>
-        <a href="contact.html" class="w-full text-center block bg-maroon-600 text-white mt-4 px-4 py-3 rounded-md shadow-md">Request a Quote</a>
+        <a href="index.php" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Home</a>
+        <a href="about.php" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">About Us</a>
+        <a href="atm-parts.php" class="bg-maroon-600/20 text-maroon-400 block px-3 py-3 rounded-md">ATM Parts & Supply</a>
+        <a href="services.php" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Repair & Support</a>
+        <a href="training.php" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Training & Consulting</a>
+        <a href="contact.php" class="text-zinc-300 hover:bg-zinc-900 hover:text-white block px-3 py-3 rounded-md">Contact Us</a>
+        <a href="contact.php" class="w-full text-center block bg-maroon-600 text-white mt-4 px-4 py-3 rounded-md shadow-md">Request a Quote</a>
       </div>
     </div>
   </header>
@@ -129,20 +129,20 @@
             <p class="text-xs text-zinc-400 mt-1 leading-relaxed">Our inventory houses thousands of unique manufacture codes. Contact us with your exact serial number for rapid sourcing.</p>
           </div>
         </div>
-        <a href="contact.html?type=part" class="px-5 py-2.5 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all shadow-md shadow-maroon-950/40 hover-lift whitespace-nowrap">
+        <a href="contact.php?type=part" class="px-5 py-2.5 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all shadow-md shadow-maroon-950/40 hover-lift whitespace-nowrap">
           Submit Part Inquiry
         </a>
       </div>
 
       <!-- Filter Tabs -->
       <div class="flex flex-wrap justify-center gap-3 mb-12 animate-on-scroll">
-        <a href="products.html" class="tab-btn active px-5 py-2.5 rounded-full border border-zinc-300 font-semibold text-sm transition-all hover:bg-zinc-50 hover:text-maroon-600 hover:border-maroon-600 text-center">
+        <a href="products.php" class="tab-btn active px-5 py-2.5 rounded-full border border-zinc-300 font-semibold text-sm transition-all hover:bg-zinc-50 hover:text-maroon-600 hover:border-maroon-600 text-center">
           All Hardware
         </a>
-        <a href="atm-parts.html" class="tab-btn px-5 py-2.5 rounded-full border border-zinc-300 font-semibold text-sm transition-all hover:bg-zinc-50 hover:text-maroon-600 hover:border-maroon-600 text-center">
+        <a href="atm-parts.php" class="tab-btn px-5 py-2.5 rounded-full border border-zinc-300 font-semibold text-sm transition-all hover:bg-zinc-50 hover:text-maroon-600 hover:border-maroon-600 text-center">
           ATM Parts Supply
         </a>
-        <a href="computer-systems.html" class="tab-btn px-5 py-2.5 rounded-full border border-zinc-300 font-semibold text-sm transition-all hover:bg-zinc-50 hover:text-maroon-600 hover:border-maroon-600 text-center">
+        <a href="computer-systems.php" class="tab-btn px-5 py-2.5 rounded-full border border-zinc-300 font-semibold text-sm transition-all hover:bg-zinc-50 hover:text-maroon-600 hover:border-maroon-600 text-center">
           Computer Systems & Accessories
         </a>
       </div>
@@ -167,7 +167,7 @@
             <span class="font-bold text-white flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-400 mr-1.5"></i> DIEBOLD NIXDORF</span>
             <span class="font-bold text-white flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-400 mr-1.5"></i> VORTEX</span>
           </div>
-          <a href="contact.html?type=atm-parts" class="px-5 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all shadow-md">
+          <a href="contact.php?type=atm-parts" class="px-5 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all shadow-md">
             Inquire Brand Availability
           </a>
         </div>
@@ -189,7 +189,7 @@
             <p class="text-xs text-zinc-600">NCR, Hyosung, Diebold Nixdorf</p>
           </div>
           <div class="p-6 pt-0">
-            <a href="contact.html?item=card-reader" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+            <a href="contact.php?item=card-reader" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
               Request Quote
             </a>
           </div>
@@ -208,7 +208,7 @@
             <p class="text-xs text-zinc-600">NCR, Hyosung, Diebold, GRG</p>
           </div>
           <div class="p-6 pt-0">
-            <a href="contact.html?item=dispenser" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+            <a href="contact.php?item=dispenser" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
               Request Quote
             </a>
           </div>
@@ -227,7 +227,7 @@
             <p class="text-xs text-zinc-600">NCR, Hyosung, Diebold Nixdorf</p>
           </div>
           <div class="p-6 pt-0">
-            <a href="contact.html?item=pinpad" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+            <a href="contact.php?item=pinpad" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
               Request Quote
             </a>
           </div>
@@ -246,7 +246,7 @@
             <p class="text-xs text-zinc-600">NCR, Hyosung, Diebold Nixdorf</p>
           </div>
           <div class="p-6 pt-0">
-            <a href="contact.html?item=printer" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+            <a href="contact.php?item=printer" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
               Request Quote
             </a>
           </div>
@@ -265,7 +265,7 @@
             <p class="text-xs text-zinc-600">Nautilus Hyosung, NCR, Diebold</p>
           </div>
           <div class="p-6 pt-0">
-            <a href="contact.html?item=ttw-atm" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+            <a href="contact.php?item=ttw-atm" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
               Request Quote
             </a>
           </div>
@@ -284,7 +284,7 @@
             <p class="text-xs text-zinc-600">NCR, Hyosung, Diebold Nixdorf</p>
           </div>
           <div class="p-6 pt-0">
-            <a href="contact.html?item=belts-rollers" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+            <a href="contact.php?item=belts-rollers" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
               Request Quote
             </a>
           </div>
@@ -309,7 +309,7 @@
             <span class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-400 mr-1.5"></i> OEM Grade Components</span>
             <span class="flex items-center"><i data-lucide="truck" class="h-4 w-4 text-maroon-400 mr-1.5"></i> Fast Delivery Nationwide</span>
           </div>
-          <a href="contact.html?type=atm-parts" class="px-6 py-2.5 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all shadow-md">
+          <a href="contact.php?type=atm-parts" class="px-6 py-2.5 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all shadow-md">
             Request Parts Bulk Quotation
           </a>
         </div>
@@ -328,7 +328,7 @@
             <p class="text-xs text-zinc-600">Corporate Offices, Financial Institutions, Schools</p>
           </div>
           <div class="p-6 pt-0">
-            <a href="contact.html?item=computers" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+            <a href="contact.php?item=computers" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
               Request Quote
             </a>
           </div>
@@ -347,7 +347,7 @@
             <p class="text-xs text-zinc-600">HP, Dell, Lenovo, Apple Mac, Asus, Acer</p>
           </div>
           <div class="p-6 pt-0">
-            <a href="contact.html?item=laptop-repair" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+            <a href="contact.php?item=laptop-repair" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
               Request Repair Quote
             </a>
           </div>
@@ -366,7 +366,7 @@
             <p class="text-xs text-zinc-600">Power IC, Chipsets, Cooling Fans, Soldering</p>
           </div>
           <div class="p-6 pt-0">
-            <a href="contact.html?item=motherboard-repair" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+            <a href="contact.php?item=motherboard-repair" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
               Request Repair Quote
             </a>
           </div>
@@ -385,7 +385,7 @@
             <p class="text-xs text-zinc-600">Dermalog, Futronic, digitalPersona</p>
           </div>
           <div class="p-6 pt-0">
-            <a href="contact.html?item=biometric-scanner" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
+            <a href="contact.php?item=biometric-scanner" class="w-full inline-flex items-center justify-center px-4 py-2 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all">
               Request Quote
             </a>
           </div>
@@ -410,7 +410,7 @@
             <span class="flex items-center"><i data-lucide="check-circle" class="h-4 w-4 text-maroon-400 mr-1.5"></i> 100% Guaranteed Quality</span>
             <span class="flex items-center"><i data-lucide="truck" class="h-4 w-4 text-maroon-400 mr-1.5"></i> Fast Nationwide Delivery</span>
           </div>
-          <a href="contact.html?type=accessories" class="px-6 py-2.5 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all shadow-md">
+          <a href="contact.php?type=accessories" class="px-6 py-2.5 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-xs font-bold transition-all shadow-md">
             Request Accessories Bulk Order
           </a>
         </div>
@@ -470,20 +470,7 @@
               <input type="checkbox" id="atm-urgent" name="atm-urgent" class="h-4 w-4 text-maroon-600 focus:ring-maroon-500 border-zinc-300 rounded">
               <label for="atm-urgent" class="ml-2 block text-xs font-bold text-slate-700 uppercase tracking-wider">Urgent Request</label>
             </div>
-            <div>
-              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Upload Image (Recommended)</label>
-              <div class="mt-1 flex justify-center px-6 pt-5 pb-6 border-2 border-zinc-300 border-dashed rounded-lg bg-white hover:bg-zinc-50 transition-colors cursor-pointer relative">
-                <div class="space-y-1 text-center">
-                  <i data-lucide="upload-cloud" class="mx-auto h-8 w-8 text-zinc-400"></i>
-                  <div class="flex text-xs text-zinc-600">
-                    <span class="relative font-bold text-maroon-600 hover:text-maroon-500">Upload a file</span>
-                    <p class="pl-1">or drag and drop</p>
-                  </div>
-                  <p class="text-xxs text-zinc-400">PNG, JPG, WEBP up to 5MB</p>
-                </div>
-                <input type="file" name="atm-image" class="absolute inset-0 opacity-0 cursor-pointer">
-              </div>
-            </div>
+
             <button type="submit" class="w-full py-3.5 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-sm font-bold shadow-md shadow-maroon-950/20 hover:shadow-maroon-500/25 transition-all">
               Submit Request
             </button>
@@ -535,20 +522,7 @@
               <input type="checkbox" id="it-urgent" name="it-urgent" class="h-4 w-4 text-maroon-600 focus:ring-maroon-500 border-zinc-300 rounded">
               <label for="it-urgent" class="ml-2 block text-xs font-bold text-slate-700 uppercase tracking-wider">Urgent Request</label>
             </div>
-            <div>
-              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Upload Image (Optional)</label>
-              <div class="mt-1 flex justify-center px-6 pt-5 pb-6 border-2 border-zinc-300 border-dashed rounded-lg bg-white hover:bg-zinc-50 transition-colors cursor-pointer relative">
-                <div class="space-y-1 text-center">
-                  <i data-lucide="upload-cloud" class="mx-auto h-8 w-8 text-zinc-400"></i>
-                  <div class="flex text-xs text-slate-650">
-                    <span class="relative font-bold text-maroon-600 hover:text-maroon-500">Upload a file</span>
-                    <p class="pl-1">or drag and drop</p>
-                  </div>
-                  <p class="text-xxs text-zinc-400">PNG, JPG, WEBP up to 5MB</p>
-                </div>
-                <input type="file" name="it-image" class="absolute inset-0 opacity-0 cursor-pointer">
-              </div>
-            </div>
+
             <button type="submit" class="w-full py-3.5 bg-maroon-600 hover:bg-maroon-500 text-white rounded-lg text-sm font-bold shadow-md shadow-maroon-950/20 hover:shadow-maroon-500/25 transition-all">
               Submit Request
             </button>
@@ -598,10 +572,10 @@
         <div>
           <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Our Services</h4>
           <ul class="space-y-2.5 text-sm">
-            <li><a href="atm-parts.html" class="hover:text-maroon-400 transition-colors">ATM Parts Supply</a></li>
-            <li><a href="computer-systems.html" class="hover:text-maroon-400 transition-colors">Computer Systems</a></li>
-            <li><a href="services.html" class="hover:text-maroon-400 transition-colors">Banking Device Repair</a></li>
-            <li><a href="services.html#diagnostics" class="hover:text-maroon-400 transition-colors">Technical Consulting</a></li>
+            <li><a href="atm-parts.php" class="hover:text-maroon-400 transition-colors">ATM Parts Supply</a></li>
+            <li><a href="computer-systems.php" class="hover:text-maroon-400 transition-colors">Computer Systems</a></li>
+            <li><a href="services.php" class="hover:text-maroon-400 transition-colors">Banking Device Repair</a></li>
+            <li><a href="services.php#diagnostics" class="hover:text-maroon-400 transition-colors">Technical Consulting</a></li>
           </ul>
         </div>
 
@@ -609,11 +583,11 @@
         <div>
           <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Quick Navigation</h4>
           <ul class="space-y-2.5 text-sm">
-            <li><a href="index.html" class="hover:text-maroon-400 transition-colors">Home Page</a></li>
-            <li><a href="about.html" class="hover:text-maroon-400 transition-colors">About Corporate</a></li>
-            <li><a href="products.html" class="hover:text-maroon-400 transition-colors">Hardware Catalog</a></li>
-            <li><a href="services.html" class="hover:text-maroon-400 transition-colors">Services Portfolio</a></li>
-            <li><a href="contact.html" class="hover:text-maroon-400 transition-colors">Contact / Quotes</a></li>
+            <li><a href="index.php" class="hover:text-maroon-400 transition-colors">Home Page</a></li>
+            <li><a href="about.php" class="hover:text-maroon-400 transition-colors">About Corporate</a></li>
+            <li><a href="products.php" class="hover:text-maroon-400 transition-colors">Hardware Catalog</a></li>
+            <li><a href="services.php" class="hover:text-maroon-400 transition-colors">Services Portfolio</a></li>
+            <li><a href="contact.php" class="hover:text-maroon-400 transition-colors">Contact / Quotes</a></li>
           </ul>
         </div>
 

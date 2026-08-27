@@ -214,7 +214,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
 
       if (progressBar) {
-        progressBar.style.width = `${(step / 4) * 100}%`;
+        progressBar.style.width = `${(step / 3) * 100}%`;
       }
 
       stepIndicators.forEach((indicator, idx) => {
@@ -231,7 +231,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (prevBtn) prevBtn.classList.add('hidden');
         if (nextBtn) nextBtn.classList.remove('hidden');
         if (submitBtn) submitBtn.classList.add('hidden');
-      } else if (step === 4) {
+      } else if (step === 3) {
         if (prevBtn) prevBtn.classList.remove('hidden');
         if (nextBtn) nextBtn.classList.add('hidden');
         if (submitBtn) submitBtn.classList.remove('hidden');
@@ -375,7 +375,7 @@ document.addEventListener('DOMContentLoaded', () => {
             else container.classList.add('hidden');
           });
         }
-        if (progressBar) progressBar.style.width = '25%';
+        if (progressBar) progressBar.style.width = '33.33%';
         if (stepIndicators.length > 0) {
           stepIndicators.forEach((indicator, idx) => {
             if (idx === 0) {
